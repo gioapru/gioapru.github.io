@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Hello and welcome to my personal website! I am an **Assistant Professor** at Reykjavik University, where I currently teach subjects within the Computer Science domain, such as Software Engineering and Deep Learning, emphasizing also their implications for Cybersecurity. 
+Hello and welcome to my personal website! I am an **Associate Professor** at Reykjavik University, where I currently teach subjects within the Computer Science domain, such as Software Engineering and Deep Learning, emphasizing also their implications for Cybersecurity. 
 
 As a **researcher**, my primary interests lie at the intersection of cybersecurity and data analytics, with a specific focus on networking, phishing, machine learning, and adversarial machine learning. I have been studying these technical subjects since I began my PhD in 2016, but I like exploring new areas. For instance, I am now interested in socio-technical research fields, such as that of human-computer interaction, as well as that of metascience (typically, by assuming either a security or a machine-learning perspective).
 
