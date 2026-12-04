@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Giovanni Apruzzese"
 title_separator          : "-"
 name                     : &name "Giovanni Apruzzese"
-description              : &description "Assistant Professor"
+description              : &description "Associate Professor"
 url                      : https://www.giovanniapruzzese.com # https://gioapru.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "gioapru.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Giovanni Apruzzese"
   avatar           : "profile.png"
-  job              : Assistant Professor
+  job              : Associate Professor
   bio              : "Cybersecurity, Machine Learning, Networking"
   location         : 
   institution      : "https://www.ru.is/en/staff/giovanni-apruzzese"
