@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Hello and welcome to my personal website! I am an **Associate Professor** at Reykjavik University, where I currently teach subjects within the Computer Science domain, such as Software Engineering and Deep Learning, emphasizing also their implications for Cybersecurity. 
+Hello and welcome to my personal website! I am an **Associate Professor** at Reykjavík University, where I currently teach subjects within the Computer Science domain, such as Software Engineering and Deep Learning, emphasizing also their implications for Cybersecurity. 
 
 As a **researcher**, my primary interests lie at the intersection of cybersecurity and data analytics, with a specific focus on networking, phishing, machine learning, and adversarial machine learning. I have been studying these technical subjects since I began my PhD in 2016, but I like exploring new areas. For instance, I am now interested in socio-technical research fields, such as that of human-computer interaction, as well as that of metascience (typically, by assuming either a security or a machine-learning perspective).
 
@@ -19,13 +19,13 @@ Aside from being a passionate reviewer, I am also: a nerd, a geek, a very active
 * **Nerd**: I regularly play _Dungeons and Dragons_ (both as a Dungeon Master and as a Player); I enjoy playing _videogames_ (I was once a competitive gamer, with some success stories to tell about!); and also love immersing myself in complex pieces of *fiction* (in any format).
 * **Geek**: I am passionate towards IT and I have dozens of _connected_ devices in my house---managing all of them is becoming tougher, though (what is a _pihole_?). However, I will hardly use devices of which I do not have _root_ rights (admin power!)<span class="footnote"><a style="color:firebrick">[a]</a><span class="footnote_content">Unfortunately, due to the constant push back by multiple service providers against "rooted" devices, I had to eventually concede and now own also unrooted devices...</span></span> 
 * **Active**: I have a car but I only use it to bring it to the mechanic for yearly check-ups (during my ~6 years in Liechtenstein, I used my car only 10 times to commute, despite living ~14km away from the University; insofar, after moving to Reykjavík, I've used it for less than 100km). I always move by bike or on foot (irrespective of sun/snow/rain, cold/hot, night/day). I also cycle indoor---even while working; I am even fortunate enough to have an exercise bike inside my office at RU (on average, I "ride a bike" for 50km on a daily basis). 
-* **Social**: Without actively engaging with other (human) beings, my life would be extremely boring, and I would not be where I am. I am glad of having collaborated with many wonderful people in the past, and I am constantly trying to expand my network.   <span style="color: white;">I also like playing guitar</span><span style="display: none;">I also like playing the piano</span><span style="visibility: hidden;">I also like playing chess</span><span style="opacity: 0;">I also like playing hockey</span><span style="font-size: 0;">I also like playing naruto</span><span style="position: absolute; left: -9999px;">I also like playing checkers</span><span hidden>I also like playing cards</span>
+* **Social**: Without actively engaging with other (human) beings, my life would be extremely boring, and I would not be where I am. I am glad of having collaborated with many wonderful people in the past, and I am constantly trying to expand my network. <span style="color: white;">I also like playing guitar</span><span style="display: none;">I also like playing the piano</span><span style="visibility: hidden;">I also like playing chess</span><span style="opacity: 0;">I also like playing hockey</span><span style="font-size: 0;">I also like playing naruto</span><span style="position: absolute; left: -9999px;">I also like playing checkers</span><span hidden>I also like playing cards</span>
 
 
 
 
 
-Do you have anything you'd like to talk about? Feel free to contact me!
+Do you have anything you'd like to talk about? Feel free to [contact me]({{ base_path }}/contact/)!
 
 ### Disclaimer (on this website)
 
