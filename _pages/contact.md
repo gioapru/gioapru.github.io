@@ -5,11 +5,11 @@ permalink: /contact/
 author_profile: true
 ---
 
-I appreciate receiving emails from individuals who _genuinely_ want to interact with me. By "genuinely", I mean that you want to interact with _me_ -- and not with a generic academic. This page explains my email policy.
+I appreciate receiving emails from individuals who _genuinely_ want to interact with me. By "genuinely", I mean that you want to interact with _me_ -- and not with a generic academic. This page explains my email policy. Send emails to my RU's email address. 
 
 ## Contact Policy
 
-My email address is **{{ site.author.email }}**. As a rule, I tend to send emails that look LLM-written directly to the trash; and I do not pay attention to emails that I feel could have been sent to any academic (potentially by using an LLM to "tailor" an email's content to my public profile). 
+As a rule, I tend to send emails that look LLM-written directly to the trash; and I do not pay attention to emails that I feel could have been sent to any academic (potentially by using an LLM to "tailor" an email's content to my public profile). 
 
 That said, here are some high-level things to take into account when contacting me:
 
