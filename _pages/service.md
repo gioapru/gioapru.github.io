@@ -11,7 +11,7 @@ author_profile: true
 * **General Chair**: IEEE Conference on Secure and Trustworthy Machine Learning (**SaTML**) [[2027](https://satml.org/){:target="_blank"}]
 * **Program Vice Co-Chair**: USENIX Security Symposium (**SEC**) [[2026](https://www.usenix.org/conference/usenixsecurity26){:target="_blank"}]
 * **Associate Editor**: ACM Transactions on AI Security and Privacy (**TAISAP**) [[since 2025](https://dl.acm.org/journal/taisap/editorial-board){:target="_blank"}]
-* **Publicity Chair**: European Symposium On Research in Computer Security (**ESORICS**) [[2026](https://sites.google.com/di.uniroma1.it/esorics2026/organization/organizing-committee){:target="_blank"}]
+* **Publicity Chair**: European Symposium On Research in Computer Security (**ESORICS**) [[2027](https://www.esorics2027.org/organization/organizing-committee){:target="_blank"},[2026](https://sites.google.com/di.uniroma1.it/esorics2026/organization/organizing-committee){:target="_blank"}]
 * **Local Chair**: New Security Paradigms Workshop (**NSPW**) [[2027](https://www.nspw.org/){:target="_blank"}]
 * **Workshop Chair**: ACM Workshop on Artificial Intelligence and Security (**AISec**) [[2026](https://aisec.cc){:target="_blank"}]
 * **General Workshop Chair**: Network and Distributed Systems Security Symposium (**NDSS**) [[2027](https://www.ndss-symposium.org/ndss2027/leadership/organizing-committee/){:target="_blank"}]; IEEE European Symposium on Security and Privacy (**EuroS&P**) [[2025](https://eurosp2025.ieee-security.org/cfw.html){:target="_blank"}, [2024](https://eurosp2024.ieee-security.org/committee-organizing.html){:target="_blank"}, [2023](https://www.ieee-security.org/TC/EuroSP2023/committee-organizing.html){:target="_blank"}] 

@@ -6,7 +6,7 @@ excerpt: "We propose an evaluation framework for measuring the performance of LL
 date: 2026-09-16
 code: '[ESORICS26b]'
 venue: 'European Symposium on Research In Computer Security'
-badge: <span class='badge badge-primary'>Conference</span>
+badge: <span class='badge badge-primary'><i class="fa fa-lightbulb"></i> Conference</span>
 type: Conference
 authors: 'Galli, D., Artioli, A., Andreolini, M., Stabili, D., <u>Apruzzese, G.</u>, Marchetti, M.'
 citation: 'Galli, D., Artioli, A., Andreolini, M., Stabili, D., Apruzzese, G., Marchetti, M (2026, Sept.). "Revisiting (and Rethinking) the Efficacy of Large Language Models for Security Assessments." In <i>European Symposium on Research in Computer Security (ESORICS)</i>.'
@@ -17,10 +17,10 @@ Large Language Models (LLMs) are increasingly used in cybersecurity. According t
 
 First, through a _systematic literature review_, we factually support our fundamental assertion. Specifically, we observed that prior work define ambiguous (or not disclosed) prompts; conduct unbounded experiments; or rely on coarse-grained evaluation metrics. Altogether, these findings indicate the lack of a consistent evaluation protocol to measure the capabilities of LLMs in security assessments. 
 Then, to fix this gap, we propose a _standardized evaluation framework_, aimed at researchers, that enables to better gauge the pros-and-cons of LLMs in security assessments. 
-Next, we demonstrate the applicability of our framework by carrying out an \textit{extensive and fully reproducible experimental campaign}, encompassing 21 LLMs tested across 87 capture-the-flag challenges spanning 4 educational systems. 
+Next, we demonstrate the applicability of our framework by carrying out an _extensive and fully reproducible experimental campaign_, encompassing 21 LLMs tested across 87 capture-the-flag challenges spanning 4 educational systems. 
 Finally, we coalesce our empirical findings in three guidelines that can shape future work on LLMs for security assessments.
 
-
+**UPDATE:** This paper was also selected for presentation at [ITASEC 2027](https://itasec.it/)
 
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="{{ base_path }}/files/papers/esorics26b/esorics26b.pdf" target="_blank" rel="noopener">Paper PDF</a> 
 <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="{{ base_path }}/files/papers/esorics26b/esorics26b_cite.html" target="_blank" rel="noopener">Cite</a>
